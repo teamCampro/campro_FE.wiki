@@ -1,4 +1,5 @@
 ## CamPro
+![image](https://github.com/teamCampro/campro_FE/assets/90304025/df987a46-25ea-4ad5-b39c-596678783488)
 캠핑을 어려워 하는 초보 캠퍼들을 위한 캠핑장 추천 서비스
 
 ## 개발 기간
