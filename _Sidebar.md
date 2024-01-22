@@ -1,7 +1,7 @@
 <h2>Introduction</h2>
 ⭐️<a href="https://github.com/teamCampro/campro_FE/wiki/Home"> 프로젝트 정보</a><br>
 👨‍👨‍👧‍👧<a href="https://github.com/teamCampro/campro_FE/wiki/멤버-소개"> 멤버 소개</a><br>
-💻 <a href="https://github.com/teamCampro/campro_FE/wiki/기술-스택"> 기술 스택 및 협업 툴</a><br>
+💻 <a href="https://github.com/teamCampro/campro_FE/wiki/기술-스택-및-협업-툴"> 기술 스택 및 협업 툴</a><br>
 
 <h2>개발 문서</h2>
 📚<a href="https://github.com/codeit-sprint-team1/Taskify/wiki/사용-라이브러리"> 사용 라이브러리</a><br>
