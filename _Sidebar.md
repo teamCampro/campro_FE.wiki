@@ -8,7 +8,7 @@
 🔡<a href="https://github.com/teamCampro/campro_FE/wiki/코드-컨벤션"> 코드 컨벤션</a><br>
 🕸<a href="https://github.com/teamCampro/campro_FE/wiki/Git-전략"> Git 전략</a><br>
 🌊<a href="https://github.com/teamCampro/campro_FE/wiki/TailwindCSS-설정"> TailwindCSS 설정</a><br>
-🤯<a href="https://github.com/teamCampro/campro_FE/wiki/발생한-문제들과-해결-방법"> 발생한 문제들과 해결 방법</a><br>
+🤯<a href="https://github.com/teamCampro/campro_FE/wiki/트러블-슈팅"> 트러블 슈팅 </a><br>
 
 <h2>팀 문서</h2>
 🏰<a href="https://github.com/teamCampro/campro_FE/wiki/그라운드-룰"> 그라운드룰</a><br>
