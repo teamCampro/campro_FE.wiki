@@ -2,7 +2,7 @@
 | 브랜치 | 역할 | 규칙 |
 | -- | -- | -- |
 | main | 배포 | 사용자들에게 배포하는 버전을 관리한다.<br> develop 브랜치에서 `merge`한다. 
-| develop | 공동 개발 | 기능, 버그 수정 등 주요 기록들이 모여있다. <br> feature 브랜치에서 `merge`한다.
+| develop | 공동 개발 | 기능, 버그 수정 등 주요 기록들이 모여있다.
 | feature | 기능 구현 | 이슈 별로 브랜치를 생성한다. <br> label 과 이슈 번호로 브랜치 생성 Ex (label) / (#이슈번호) 
 
 ## Commit Message 컨벤션
